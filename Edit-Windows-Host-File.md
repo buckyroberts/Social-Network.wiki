@@ -4,7 +4,7 @@
 
 ### Step 1
 
-Open the file `C:\WINDOWS\system32\drivers\etc\hosts`
+Open the file `C:\Windows\System32\drivers\etc\hosts`
 
 ![](http://i.imgur.com/8NY7D2K.png)
 
