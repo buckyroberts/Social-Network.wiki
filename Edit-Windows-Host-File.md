@@ -6,7 +6,7 @@
 
 Open the file `C:\Windows\System32\drivers\etc\hosts`
 
-![](http://i.imgur.com/6bYgF1w.png)
+![](http://i.imgur.com/8NY7D2K.png)
 
 ***
 
@@ -19,7 +19,7 @@ Add the following code snippet to the bottom and save the file.
 127.0.0.1       tnb-dev.com
 ```
 
-![](http://i.imgur.com/LFLJP9Q.png)
+![](http://i.imgur.com/6bYgF1w.png)
 
 ***
 
