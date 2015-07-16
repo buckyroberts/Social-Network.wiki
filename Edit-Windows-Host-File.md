@@ -36,4 +36,4 @@ Once saved, drag and replace the file using Windows explorer.
 
 ***
 
-Your local development environment is now ready. We can now [download and setup the project](https://github.com/thenewboston-developers/thenewboston/wiki/Forking-the-Repository).
+Your local development environment is now ready. We can now [download and setup the project](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Forking-the-Repository).
