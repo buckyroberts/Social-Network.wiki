@@ -8,3 +8,7 @@
 * [Edit Windows Host File](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Edit-Windows-Host-File)
 * [Forking the Repository](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Forking-the-Repository)
 * [Setting up the Database](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Setting-Up-the-Database)
+
+**How To**
+
+* [Notes](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Notes)
