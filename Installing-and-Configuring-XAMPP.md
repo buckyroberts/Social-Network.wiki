@@ -31,13 +31,13 @@ Add the following code snippet to the bottom.
 NameVirtualHost *:80
 
 <VirtualHost *:80>
-	DocumentRoot "C:/xampp/htdocs"
-	ServerName localhost
+    DocumentRoot "C:/xampp/htdocs"
+    ServerName localhost
 </VirtualHost>
 
 <VirtualHost *:80>
-	DocumentRoot "C:/xampp/htdocs/thenewboston-Social-Network"
-	ServerName developer.thenewboston.com
+    DocumentRoot "C:/xampp/htdocs/thenewboston-Social-Network"
+    ServerName tnb-dev.com
 </VirtualHost>
 ```
 
