@@ -41,7 +41,7 @@ NameVirtualHost *:80
 </VirtualHost>
 ```
 
-![](http://i.imgur.com/j3F4aus.png)
+![](http://i.imgur.com/4tQLlke.png)
 
 ***
 
