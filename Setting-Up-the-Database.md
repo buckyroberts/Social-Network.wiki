@@ -12,7 +12,7 @@ Go to [http://localhost/phpmyadmin/](http://localhost/phpmyadmin/)
 
 ### Step 2
 
-Follow these steps to import the main database structure: 
+Follow these steps to import the main database structure and sample data: 
 * `Import`
 * `Choose File`
 * `C:\xampp\htdocs\thenewboston-Social-Network\db\tnb-database.sql`
