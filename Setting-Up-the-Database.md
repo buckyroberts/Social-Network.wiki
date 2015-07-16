@@ -22,8 +22,7 @@ Follow these steps to import the main database structure:
 
 ***
 
-Setup is now complete! You can visit the site by going to:
-* [http://tnb-dev.com/](http://tnb-dev.com/)
+Setup is now complete! You can visit the site by going to: [http://tnb-dev.com/](http://tnb-dev.com/)
 
 Default Admin Login:
 * admin@thenewboston.com
