@@ -16,7 +16,7 @@ Add the following code snippet to the bottom and save the file.
 
 ```
 127.0.0.1       localhost
-127.0.0.1       developer.thenewboston.com
+127.0.0.1       tnb-dev.com
 ```
 
 ![](http://i.imgur.com/LFLJP9Q.png)
