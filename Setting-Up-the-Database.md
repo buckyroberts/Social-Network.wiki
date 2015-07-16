@@ -25,4 +25,4 @@ Follow these steps to import the main database structure:
 Setup is now complete! You can visit the site by going to:
 * [http://tnb-dev.com/](http://tnb-dev.com/)
 
-![](http://i.imgur.com/UCokE97.png)
+![](http://i.imgur.com/tw02mGF.png)
