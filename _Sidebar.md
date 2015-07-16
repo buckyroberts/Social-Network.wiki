@@ -11,4 +11,4 @@
 
 **How To**
 
-* [Notes](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Notes)
+* Coming soon
