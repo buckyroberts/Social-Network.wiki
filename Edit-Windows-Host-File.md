@@ -19,7 +19,7 @@ Add the following code snippet to the bottom and save the file.
 127.0.0.1       tnb-dev.com
 ```
 
-![](http://i.imgur.com/6bYgF1w.png)
+![](http://i.imgur.com/TFqmgRE.png)
 
 ***
 
