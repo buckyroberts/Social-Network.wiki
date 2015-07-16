@@ -6,7 +6,7 @@
 
 Open the file `C:\Windows\System32\drivers\etc\hosts`
 
-![](http://i.imgur.com/8NY7D2K.png)
+![](http://i.imgur.com/6bYgF1w.png)
 
 ***
 
