@@ -22,28 +22,7 @@ Follow these steps to import the main database structure:
 
 ***
 
-### Step 3
-
-Select the new database that you just imported by going to: 
-* `Databases > buckysroom`
-
-![](http://i.imgur.com/lr1QAWa.png)
-
-***
-
-### Step 4
-
-You can now import the core data for the database using: 
-* `Import`
-* `Choose File`
-* `C:\xampp\htdocs\thenewboston-Social-Network\db\tnb-database-data.sql`
-* `Go`
-
-![](http://i.imgur.com/8OZ5NSI.png)
-
-***
-
 Setup is now complete! You can visit the site by going to:
-* [http://developer.thenewboston.com/](http://developer.thenewboston.com/)
+* [http://tnb-dev.com/](http://tnb-dev.com/)
 
 ![](http://i.imgur.com/UCokE97.png)
