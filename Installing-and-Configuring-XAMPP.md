@@ -45,4 +45,4 @@ NameVirtualHost *:80
 
 ***
 
-XAMPP is now installed and setup properly. You are now ready to [edit your Windows host file](https://github.com/thenewboston-developers/thenewboston/wiki/Edit-Windows-Host-File).
+XAMPP is now installed and setup properly. You are now ready to [edit your Windows host file](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Edit-Windows-Host-File).
