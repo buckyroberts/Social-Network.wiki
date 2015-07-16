@@ -42,4 +42,4 @@ Once all files have been downloaded, open up XAMPP and start Apache and MySQL.
 
 ***
 
-The last thing we have left to do is [setting up the websites database](https://github.com/thenewboston-developers/thenewboston/wiki/Setting-Up-the-Database).
+The last thing we have left to do is [setting up the websites database](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Setting-Up-the-Database).
