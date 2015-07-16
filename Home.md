@@ -8,8 +8,8 @@ Tenderloin turducken spare ribs beef ribs prosciutto rump. Corned beef leberkas 
 
 ## Meet the Team
 
-![](http://i.imgur.com/qsLfLqd.jpg)
-![](http://i.imgur.com/9FaOUZV.jpg)
-![](http://i.imgur.com/rVASmUK.jpg)
-![](http://i.imgur.com/zvdPOZU.jpg)
-![](http://i.imgur.com/7yUvePI.jpg)
+<a href="https://www.thenewboston.com/profile.php?user=1">![](http://i.imgur.com/qsLfLqd.jpg)</a>
+<a href="https://www.thenewboston.com/profile.php?user=27">![](http://i.imgur.com/9FaOUZV.jpg)</a>
+<a href="https://www.thenewboston.com/profile.php?user=23">![](http://i.imgur.com/rVASmUK.jpg)</a>
+<a href="https://www.thenewboston.com/profile.php?user=553">![](http://i.imgur.com/zvdPOZU.jpg)</a>
+<a href="https://www.thenewboston.com/profile.php?user=2">![](http://i.imgur.com/7yUvePI.jpg)</a>
