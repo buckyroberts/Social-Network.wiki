@@ -18,7 +18,7 @@ Follow these steps to import the main database structure:
 * `C:\xampp\htdocs\thenewboston-Social-Network\db\tnb-database.sql`
 * `Go`
 
-![](http://i.imgur.com/TTTrWYs.png)
+![](http://i.imgur.com/lX5zuwj.png)
 
 ***
 
