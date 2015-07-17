@@ -9,6 +9,6 @@
 * [Forking the Repository](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Forking-the-Repository)
 * [Setting up the Database](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Setting-Up-the-Database)
 
-**How To**
+**More**
 
-* Coming soon
+* [Developer Basics](https://github.com/thenewboston-developers/thenewboston-Social-Network/wiki/Developer-Basics)
