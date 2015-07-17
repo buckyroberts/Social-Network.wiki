@@ -16,7 +16,7 @@ Slack is a real-time chat system that also has some other cool features built in
 
 **Developers Forum** - <https://www.thenewboston.com/forum/category.php?id=177>
 
-The official forum for thenewboston developers. If you need any help, have any ideas, or just feel like hanging out then this is the place.
+Official forum for thenewboston developers. If you need any help, have any ideas, or just feel like hanging out then this is the place.
 
 ## Meet the Team
 
