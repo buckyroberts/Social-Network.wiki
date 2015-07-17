@@ -4,7 +4,7 @@
 
 Welcome to the official wiki for **thenewboston Social Network.** Here you will find a number of guides, articles, resources, and other useful information for developers.
 
-## Useful Links
+## Developer Links
 
 **Trello** - <https://trello.com/b/hdJaUCMV/social-network>
 
