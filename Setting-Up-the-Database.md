@@ -24,8 +24,4 @@ Follow these steps to import the main database structure and sample data:
 
 Setup is now complete! You can visit the site by going to: [http://tnb-dev.com/](http://tnb-dev.com/)
 
-Default Admin Login:
-* admin@thenewboston.com
-* pass1234
-
 ![](http://i.imgur.com/mt3jzEM.png)
