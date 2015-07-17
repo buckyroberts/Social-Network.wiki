@@ -2,9 +2,17 @@
 
 ## thenewboston Social Network Wiki
 
-Corned beef landjaeger bacon ham hock tenderloin ham strip steak beef ribs. Sirloin jowl shankle tri-tip brisket. Ball tip porchetta fatback brisket biltong. Ground round sirloin cupim sausage tongue pancetta chuck pork loin ham hock kielbasa flank meatloaf. Kielbasa ham hock pig, venison cow tongue bresaola turducken shoulder hamburger cupim rump.
+Welcome to the official wiki for **thenewboston Social Network.** Here you will find a number of guides, articles, resources, and other useful information for developers.
 
-Tenderloin turducken spare ribs beef ribs prosciutto rump. Corned beef leberkas shank brisket boudin shankle. Kielbasa alcatra tri-tip pork chop, rump cupim t-bone corned beef ground round. Chuck jowl shank drumstick.
+## Useful Links
+
+**Developers Forum** - <https://www.thenewboston.com/forum/category.php?id=177>
+
+* The official forum for thenewboston developers. If you need any help, have any ideas, or just feel like hanging out then this is the place.
+
+**Trello** - <https://trello.com/b/hdJaUCMV/social-network>
+
+* Trello is a tool where you can easily organize and manage different tasks. Basically "digital sticky notes" to keep the development team up to date on what's going on.
 
 ## Meet the Team
 
